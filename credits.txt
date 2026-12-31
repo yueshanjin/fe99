@@ -1,7 +1,7 @@
 RIVAL SPORTS  /  FERRUM 99
 https://fe99.robertjin.com/
 
-本作供免费、非商业体验。匹兹堡熔炉、波士顿风暴、奥斯汀公牛、西雅图虎鲸及球员均为虚构。标志、队徽、战术界面、球员和橄榄球为本作设计。
+本作供免费、非商业体验。熔炉队、波士顿风暴、奥斯汀公牛、西雅图虎鲸及球员均为虚构。标志、队徽、战术界面和球员造型为本作设计。
 
 THE FOUNDRY  /  熔炉球场
 
@@ -13,9 +13,17 @@ CC BY-NC-SA 4.0  https://creativecommons.org/licenses/by-nc-sa/4.0/
 改编场馆（含 venue/wakrah.glb、venue/rows.json 和运行时对场馆的改编）继续按 CC BY-NC-SA 4.0 共享，使用时请署名、限非商业、以相同方式共享。
 Adapted from the stadium by Ninh Phạm. Simplified the seating, calibrated scale and materials, replaced the pitch, and added American football markings, goalposts, sidelines, lighting and displays. The adapted venue is shared under CC BY-NC-SA 4.0.
 
+GAME BALL  /  比赛用球
+
+Superbowl 2022 NFL ball — xtremelifestylx
+https://sketchfab.com/3d-models/superbowl-2022-nfl-ball-e964f2811a71472581eb244e812c2120
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+从球体和缝线网格改编，调整尺寸与朝向，重新展开贴图坐标，替换皮革纹理、凹凸细节与标记。成品文件为 venue/ball.glb，球面材质由游戏生成。
+Adapted mesh and laces. Reoriented, rescaled and remapped with new pebbled leather, normal map and Fe99 marking.
+
 画面与声音
 
-主菜单和决胜时刻的运动员画面、看台观众图集由 OpenAI Image Generation 生成。沿用 RIVAL SPORTS 由 Sound 生成的室外观众环境声和欢呼声。触球、擒抱、哨音与界面反馈实时合成。
+主菜单和决胜时刻的运动员画面、球员面部贴图与看台观众图集由 OpenAI Image Generation 生成。沿用 RIVAL SPORTS 由 Sound 生成的室外观众环境声和欢呼声。触球、擒抱、哨音与界面反馈实时合成。
 
 渲染与字体
 
