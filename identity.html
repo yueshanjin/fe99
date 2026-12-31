@@ -1,11 +1,276 @@
-<!doctype html><html lang="zh-CN"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>FERRUM 99 · 品牌手册</title><style>
-*{box-sizing:border-box}body{margin:auto;background:#0c0e12;color:#f5f4ec;font:600 14px/1.6 'PingFang SC',system-ui,sans-serif}
-header{background:linear-gradient(90deg,rgba(0,0,0,.65),transparent 72%),linear-gradient(0deg,#0c0e12,transparent 22%),url(./art/tunnel.png) 56% 45%/cover;min-height:51vw;display:flex;flex-direction:column;justify-content:center;align-items:start;padding:6%}
-header svg{width:39vw;filter:drop-shadow(0 5px 12px #0008)}small{letter-spacing:.22em;color:#ffc13b;font-size:clamp(10px,1.1vw,16px)}h1{font-size:clamp(13px,1.28vw,22px);letter-spacing:.12em;margin:2.5vw 0 0;text-shadow:0 2px 8px #000}main{padding:0 6vw 5vw}h2{font-size:18px;margin:3em 0 1.4em;display:flex;align-items:center;justify-content:space-between}h2:first-child{margin-top:1.4em}p{font-weight:400;color:#b8c1ce;max-width:47em;line-height:1.85}section{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}a{color:#fff;background:radial-gradient(#ffffff0d .6px,transparent 1px) 0 0/4px 4px,#171b20;position:relative;display:grid;place-items:center;aspect-ratio:1.35;text-decoration:none;padding-bottom:10%;transition:background-color .2s}a svg{width:78%;max-height:9vw}a:nth-child(2) svg,a:nth-child(3) svg,a:nth-child(8) svg,section:last-child svg{width:48%}#kit a:nth-child(5),#kit a:nth-child(6){background:#e7e9eb;color:#090c10}#kit a:nth-child(8){background:#ffc13b;color:#090c10}a:hover{outline:2px solid #ffc13b;z-index:1;background-color:#242932}label{position:absolute;inset:auto 7% 7%;display:flex;justify-content:space-between;font-size:12px;pointer-events:none}label b{opacity:.62;font-size:11px}article{display:flex;gap:2px;margin:24px 0}article b{flex:1;padding:14px;font:600 12px monospace;letter-spacing:.05em}
-@media(max-width:760px){section{grid-template-columns:1fr 1fr}a svg{max-height:18vw}header{min-height:80vw;background-position:68% center}header svg{width:50vw}label{font-size:10px}article b{font-size:10px;padding:10px}h1{font-size:11px}}
+<!doctype html><html lang="zh-CN"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRmUiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzBiMGUxMyIgcng9IjE3Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOCAyMCkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzIDApIHNrZXdYKC0xMikiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEg3MUw1OSAxMkgwWiBNMCAxN0gyN0wyMiAyOEgxNFY0OEwwIDU5WiBNMzQgMTdINjJMNjkgMjRWMzlIMzlWNDRINjhMNTcgNTVIMzJMMjYgNDlWMjVaTTM5IDI3VjMxSDU2VjI3WiIgZmlsbD0iI2ZmYzEzYiIvPjwvZz48L2c+PC9zdmc+"><title>FERRUM 99 · 品牌手册</title><style>
+:root{--art:url(./art/tunnel.png)}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: auto;
+  color: #f5f4ec;
+  background: radial-gradient(ellipse 80% 700px at 16% 46%, #1c232e8a, transparent), #0b0e13;
+  font:
+    600 14px/1.6 'PingFang SC',
+    system-ui,
+    sans-serif;
+}
+header {
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.78), transparent 76%),
+    linear-gradient(0deg, #0b0e13, transparent 28%),
+    var(--art) 56% 45% / cover;
+  min-height: clamp(420px, 45vw, 860px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  padding: 6vw max(6vw, calc(50% - 753px));
+}
+header svg {
+  width: min(37vw, 610px);
+  filter: drop-shadow(0 5px 12px #0008);
+}
+small {
+  letter-spacing: 0.18em;
+  color: #ffc13b;
+  font-size: clamp(10px, 0.9vw, 14px);
+}
+h1 {
+  font-size: clamp(13px, 1.12vw, 21px);
+  letter-spacing: 0.12em;
+  margin: 1.8vw 0 0;
+  text-shadow: 0 2px 8px #000;
+}
+header a {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 12px 20px;
+  border-radius: 15px;
+  color: #0b0e13;
+  background: linear-gradient(140deg, #ffda70, #ffb725);
+  box-shadow:
+    inset 0 1px 0 #ffffffa1,
+    0 5px 20px #0004;
+  font-size: 14px;
+}
+main {
+  width: 88%;
+  max-width: 1506px;
+  margin: 0 auto;
+  padding-bottom: 7vw;
+}
+h2 {
+  font-size: 20px;
+  margin: 3.2em 0 1.2em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+h2:first-child {
+  margin-top: 1.1em;
+  margin-bottom: 0.7em;
+}
+p {
+  font-weight: 450;
+  color: #b8c1ce;
+  max-width: 57em;
+  line-height: 1.85;
+  text-wrap: pretty;
+  margin: 8px 0;
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.15vw, 20px);
+}
+a {
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform 0.22s,
+    background-color 0.22s,
+    box-shadow 0.22s;
+}
+section a {
+  --glint: #ffffff0c;
+  --tint: #191e26;
+  background:
+    radial-gradient(ellipse 85% 100% at 38% 0%, var(--glint), transparent),
+    linear-gradient(140deg, transparent, #0a0c1040), var(--tint);
+  border-radius: clamp(18px, 1.75vw, 28px);
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.38;
+  padding-bottom: 9%;
+  box-shadow:
+    inset 0 1px 0 #ffffff21,
+    inset 0 0 0 1px #e5edff10,
+    0 8px 23px #0002;
+}
+section a svg {
+  width: 77%;
+  max-height: min(9vw, 154px);
+  transition: transform 0.32s cubic-bezier(0.17, 0.64, 0.25, 1);
+}
+#kit a:nth-child(2) svg,
+#kit a:nth-child(3) svg,
+#kit a:nth-child(8) svg,
+section:last-child svg {
+  width: 47%;
+}
+#kit a:nth-child(5),
+#kit a:nth-child(6) {
+  background: linear-gradient(154deg, #f7f7f7, #d5dae1);
+  color: #090c10;
+}
+#kit a:nth-child(8) {
+  background: linear-gradient(135deg, #ffda71, #ffb621);
+  color: #090c10;
+}
+section:last-child a:nth-child(1) {
+  --glint: #ffbb3824;
+}
+section:last-child a:nth-child(2) {
+  --glint: #60bbff2b;
+}
+section:last-child a:nth-child(3) {
+  --glint: #ff674326;
+}
+section:last-child a:nth-child(4) {
+  --glint: #39e4bc20;
+}
+label {
+  position: absolute;
+  inset: auto 7.4% 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  pointer-events: none;
+}
+label b {
+  background: #ffffff0e;
+  border-radius: 9px;
+  padding: 4px 10px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  opacity: 0.86;
+}
+#kit a:is(:nth-child(5), :nth-child(6), :nth-child(8)) label b {
+  background: #15171710;
+}
+article {
+  display: flex;
+  gap: clamp(10px, 1.1vw, 20px);
+  margin: 24px 0 clamp(14px, 1.2vw, 22px);
+}
+article b {
+  flex: 1;
+  border-radius: 15px;
+  padding: 15px 20px;
+  font: 600 12px monospace;
+  letter-spacing: 0.05em;
+}
+a:focus-visible {
+  outline: 2px solid #ffc13b;
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  a:hover {
+    transform: translateY(-3px);
+    box-shadow:
+      inset 0 0 0 1px #ffc13b9e,
+      0 14px 30px #0005;
+  }
+  section a:hover svg {
+    transform: translateY(-2px) scale(1.025);
+  }
+}
+a:active {
+  transform: scale(0.98);
+}
+@media (max-width: 920px) {
+  section {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  section a svg {
+    max-height: 18vw;
+  }
+  header {
+    min-height: 67vw;
+    background-position: 68% center;
+  }
+  header svg {
+    width: 48vw;
+  }
+}
+@media (max-width: 600px) {
+  header {
+    min-height: 91vw;
+    background-position: 79% center;
+  }
+  header a {
+    padding: 8px 13px;
+    margin-top: 20px;
+    font-size: 12px;
+    gap: 15px;
+    border-radius: 12px;
+  }
+  header svg {
+    width: 52vw;
+  }
+  h1 {
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    margin-top: 14px;
+  }
+  h2 {
+    font-size: 17px;
+    margin-top: 2.2em;
+  }
+  p {
+    font-size: 13px;
+  }
+  main {
+    width: 90%;
+  }
+  article {
+    margin: 16px 0 12px;
+    gap: 8px;
+  }
+  article b {
+    font-size: 10px;
+    padding: 11px;
+    border-radius: 12px;
+  }
+  label {
+    font-size: 11px;
+  }
+  label b {
+    font-size: 9px;
+    padding: 3px 6px;
+  }
+  section {
+    gap: 10px;
+  }
+  section a {
+    aspect-ratio: 1.12;
+    padding-bottom: 15%;
+  }
+  section a svg {
+    max-height: 21vw;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
 </style></head><body>
-<header><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 431 60"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#ffc13b"/></g><g transform="translate(87 6) scale(0.997 1.13)"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#f5f4ec"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#f5f4ec"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#f5f4ec"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#f5f4ec"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g></g></g></svg><h1>FERRUM NINE-NINE　 /　 美式橄榄球</h1></header>
-<main><h2>标志与字标 <small>RIVAL SPORTS　 /　 01</small></h2><p>Fe 的两笔共用一条向前切出的横梁。双 9 取自端区前的最后九十九码，棱角沿用球衣号码的切边。点选任一图形保存矢量文件。</p>
+<header><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 431 60"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#ffc13b"/></g><g transform="translate(87 6) scale(0.997 1.13)"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#f5f4ec"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#f5f4ec"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#f5f4ec"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#f5f4ec"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g></g></g></svg><h1>FERRUM NINE-NINE　 /　 美式橄榄球</h1><a href="https://fe99.robertjin.com/">进入游戏 <span>→</span></a></header>
+<main><h2>标志与字标 <small>RIVAL SPORTS　 /　 01</small></h2><p>Ferrum 在拉丁语中意为铁。标志把 Fe 连成一道向前倾的横梁，双 9 沿用了球衣号码的切角。<br>从己方一码线到对方端区，正好九十九码。点击图形可下载 SVG。</p>
 <article><b style="background:#ffc13b;color:black">#FFC13B</b><b style="background:#0b0e13;box-shadow:inset 0 0 0 1px #fff2">#0B0E13</b><b style="background:#f5f4ec;color:black">#F5F4EC</b></article>
 <section id=kit><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRkVSUlVNIDk5IiB2aWV3Qm94PSIwIDAgNDMxIDYwIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMyAwKSBza2V3WCgtMTIpIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBINzFMNTkgMTJIMFogTTAgMTdIMjdMMjIgMjhIMTRWNDhMMCA1OVogTTM0IDE3SDYyTDY5IDI0VjM5SDM5VjQ0SDY4TDU3IDU1SDMyTDI2IDQ5VjI1Wk0zOSAyN1YzMUg1NlYyN1oiIGZpbGw9IiNmZmMxM2IiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODcgNikgc2NhbGUoMC45OTcgMS4xMykiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkgMCkgc2tld1goLTEyKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDM0VjEwSDEyVjE2SDMwVjI2SDEyVjQySDBaIiBmaWxsPSIjZjVmNGVjIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMzRWMTBIMTJWMTZIMzFWMjVIMTJWMzJIMzRWNDJIMFoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTggMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgxMlYzMUgyNVYwSDM3VjM1TDMwIDQySDdMMCAzNVoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAxIDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMTZMMjQgMjBMMzIgMEg0OFY0MkgzNlYxN0wyNyAzOUgyMUwxMiAxN1Y0MkgwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2ZmYzEzYiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTkgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2ZmYzEzYiIvPjwvZz48L2c+PC9nPjwvc3ZnPg==" download="F99-wide.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 431 60"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#ffc13b"/></g><g transform="translate(87 6) scale(0.997 1.13)"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#f5f4ec"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#f5f4ec"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#f5f4ec"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#f5f4ec"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g></g></g></svg><label>横向组合<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRmUiIHZpZXdCb3g9IjAgMCA4NSA2MCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMgMCkgc2tld1goLTEyKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDcxTDU5IDEySDBaIE0wIDE3SDI3TDIyIDI4SDE0VjQ4TDAgNTlaIE0zNCAxN0g2Mkw2OSAyNFYzOUgzOVY0NEg2OEw1NyA1NUgzMkwyNiA0OVYyNVpNMzkgMjdWMzFINTZWMjdaIiBmaWxsPSIjZmZjMTNiIi8+PC9nPjwvc3ZnPg==" download="F99-fe.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fe" viewBox="0 0 85 60"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#ffc13b"/></g></svg><label>铁元素 · Fe<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRkVSUlVNIDk5IiB2aWV3Qm94PSIwIDAgMzQ0IDIwNiI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzAgMCkgc2NhbGUoMi40KSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMgMCkgc2tld1goLTEyKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDcxTDU5IDEySDBaIE0wIDE3SDI3TDIyIDI4SDE0VjQ4TDAgNTlaIE0zNCAxN0g2Mkw2OSAyNFYzOUgzOVY0NEg2OEw1NyA1NUgzMkwyNiA0OVYyNVpNMzkgMjdWMzFINTZWMjdaIiBmaWxsPSIjZmZjMTNiIi8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDE2NCkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkgMCkgc2tld1goLTEyKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDM0VjEwSDEyVjE2SDMwVjI2SDEyVjQySDBaIiBmaWxsPSIjZjVmNGVjIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMzRWMTBIMTJWMTZIMzFWMjVIMTJWMzJIMzRWNDJIMFoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTggMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgxMlYzMUgyNVYwSDM3VjM1TDMwIDQySDdMMCAzNVoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAxIDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMTZMMjQgMjBMMzIgMEg0OFY0MkgzNlYxN0wyNyAzOUgyMUwxMiAxN1Y0MkgwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2ZmYzEzYiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTkgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2ZmYzEzYiIvPjwvZz48L2c+PC9nPjwvc3ZnPg==" download="F99-stack.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 344 206"><g transform="translate(70 0) scale(2.4)"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#ffc13b"/></g></g><g transform="translate(0 164)"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#f5f4ec"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#f5f4ec"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#f5f4ec"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#f5f4ec"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g></g></g></svg><label>直式组合<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRkVSUlVNIDk5IiB2aWV3Qm94PSIwIDAgMzQ0IDQyIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5IDApIHNrZXdYKC0xMikiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzNFYxMEgxMlYxNkgzMFYyNkgxMlY0MkgwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOCAwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDM0VjEwSDEyVjE2SDMxVjI1SDEyVjMySDM0VjQySDBaIiBmaWxsPSIjZjVmNGVjIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDc2IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMzFMMzcgNlYyMkwzMCAyOEwzOSA0MkgyNUwxNyAyOEgxMlY0MkgwWk0xMiAxMFYxOEgyNVYxMFoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE4IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMzFMMzcgNlYyMkwzMCAyOEwzOSA0MkgyNUwxNyAyOEgxMlY0MkgwWk0xMiAxMFYxOEgyNVYxMFoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTYwIDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMTJWMzFIMjVWMEgzN1YzNUwzMCA0Mkg3TDAgMzVaIiBmaWxsPSIjZjVmNGVjIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMSAwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDE2TDI0IDIwTDMyIDBINDhWNDJIMzZWMTdMMjcgMzlIMjFMMTIgMTdWNDJIMFoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYwIDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03IDBIMjhMMzUgN1YzNUwyOCA0MkgwVjMySDIzVjI3SDZMMCAyMVY3Wk0xMiAxMFYxOEgyM1YxMFoiIGZpbGw9IiNmZmMxM2IiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjk5IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03IDBIMjhMMzUgN1YzNUwyOCA0MkgwVjMySDIzVjI3SDZMMCAyMVY3Wk0xMiAxMFYxOEgyM1YxMFoiIGZpbGw9IiNmZmMxM2IiLz48L2c+PC9nPjwvc3ZnPg==" download="F99-type.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 344 42"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#f5f4ec"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#f5f4ec"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#f5f4ec"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#f5f4ec"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#ffc13b"/></g></g></svg><label>独立字标<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRkVSUlVNIDk5IiB2aWV3Qm94PSIwIDAgNDMxIDYwIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMyAwKSBza2V3WCgtMTIpIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBINzFMNTkgMTJIMFogTTAgMTdIMjdMMjIgMjhIMTRWNDhMMCA1OVogTTM0IDE3SDYyTDY5IDI0VjM5SDM5VjQ0SDY4TDU3IDU1SDMyTDI2IDQ5VjI1Wk0zOSAyN1YzMUg1NlYyN1oiIGZpbGw9IiNlNjk5MDciLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODcgNikgc2NhbGUoMC45OTcgMS4xMykiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkgMCkgc2tld1goLTEyKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDM0VjEwSDEyVjE2SDMwVjI2SDEyVjQySDBaIiBmaWxsPSIjMGIwZTEzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMzRWMTBIMTJWMTZIMzFWMjVIMTJWMzJIMzRWNDJIMFoiIGZpbGw9IiMwYjBlMTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTggMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgxMlYzMUgyNVYwSDM3VjM1TDMwIDQySDdMMCAzNVoiIGZpbGw9IiMwYjBlMTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAxIDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMTZMMjQgMjBMMzIgMEg0OFY0MkgzNlYxN0wyNyAzOUgyMUwxMiAxN1Y0MkgwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2U2OTkwNyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTkgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2U2OTkwNyIvPjwvZz48L2c+PC9nPjwvc3ZnPg==" download="F99-carbon.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 431 60"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#e69907"/></g><g transform="translate(87 6) scale(0.997 1.13)"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#0b0e13"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#0b0e13"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#0b0e13"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#0b0e13"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#0b0e13"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#0b0e13"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#e69907"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#e69907"/></g></g></g></svg><label>浅底标志<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRkVSUlVNIDk5IiB2aWV3Qm94PSIwIDAgNDMxIDYwIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMyAwKSBza2V3WCgtMTIpIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBINzFMNTkgMTJIMFogTTAgMTdIMjdMMjIgMjhIMTRWNDhMMCA1OVogTTM0IDE3SDYyTDY5IDI0VjM5SDM5VjQ0SDY4TDU3IDU1SDMyTDI2IDQ5VjI1Wk0zOSAyN1YzMUg1NlYyN1oiIGZpbGw9IiMwYjBlMTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODcgNikgc2NhbGUoMC45OTcgMS4xMykiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkgMCkgc2tld1goLTEyKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDM0VjEwSDEyVjE2SDMwVjI2SDEyVjQySDBaIiBmaWxsPSIjMGIwZTEzIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMzRWMTBIMTJWMTZIMzFWMjVIMTJWMzJIMzRWNDJIMFoiIGZpbGw9IiMwYjBlMTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTggMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgxMlYzMUgyNVYwSDM3VjM1TDMwIDQySDdMMCAzNVoiIGZpbGw9IiMwYjBlMTMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAxIDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMTZMMjQgMjBMMzIgMEg0OFY0MkgzNlYxN0wyNyAzOUgyMUwxMiAxN1Y0MkgwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTkgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iIzBiMGUxMyIvPjwvZz48L2c+PC9nPjwvc3ZnPg==" download="F99-black.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 431 60"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#0b0e13"/></g><g transform="translate(87 6) scale(0.997 1.13)"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#0b0e13"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#0b0e13"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#0b0e13"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#0b0e13"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#0b0e13"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#0b0e13"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#0b0e13"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#0b0e13"/></g></g></g></svg><label>黑色单墨<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRkVSUlVNIDk5IiB2aWV3Qm94PSIwIDAgNDMxIDYwIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMyAwKSBza2V3WCgtMTIpIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBINzFMNTkgMTJIMFogTTAgMTdIMjdMMjIgMjhIMTRWNDhMMCA1OVogTTM0IDE3SDYyTDY5IDI0VjM5SDM5VjQ0SDY4TDU3IDU1SDMyTDI2IDQ5VjI1Wk0zOSAyN1YzMUg1NlYyN1oiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODcgNikgc2NhbGUoMC45OTcgMS4xMykiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkgMCkgc2tld1goLTEyKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAwSDM0VjEwSDEyVjE2SDMwVjI2SDEyVjQySDBaIiBmaWxsPSIjZjVmNGVjIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM4IDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMzRWMTBIMTJWMTZIMzFWMjVIMTJWMzJIMzRWNDJIMFoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzYgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTggMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgzMUwzNyA2VjIyTDMwIDI4TDM5IDQySDI1TDE3IDI4SDEyVjQySDBaTTEyIDEwVjE4SDI1VjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEgxMlYzMUgyNVYwSDM3VjM1TDMwIDQySDdMMCAzNVoiIGZpbGw9IiNmNWY0ZWMiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAxIDApIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBIMTZMMjQgMjBMMzIgMEg0OFY0MkgzNlYxN0wyNyAzOUgyMUwxMiAxN1Y0MkgwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNjAgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTkgMCkiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTcgMEgyOEwzNSA3VjM1TDI4IDQySDBWMzJIMjNWMjdINkwwIDIxVjdaTTEyIDEwVjE4SDIzVjEwWiIgZmlsbD0iI2Y1ZjRlYyIvPjwvZz48L2c+PC9nPjwvc3ZnPg==" download="F99-white.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FERRUM 99" viewBox="0 0 431 60"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#f5f4ec"/></g><g transform="translate(87 6) scale(0.997 1.13)"><g transform="translate(9 0) skewX(-12)"><g transform="translate(0 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H30V26H12V42H0Z" fill="#f5f4ec"/></g><g transform="translate(38 0)"><path fill-rule="evenodd" d="M0 0H34V10H12V16H31V25H12V32H34V42H0Z" fill="#f5f4ec"/></g><g transform="translate(76 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(118 0)"><path fill-rule="evenodd" d="M0 0H31L37 6V22L30 28L39 42H25L17 28H12V42H0ZM12 10V18H25V10Z" fill="#f5f4ec"/></g><g transform="translate(160 0)"><path fill-rule="evenodd" d="M0 0H12V31H25V0H37V35L30 42H7L0 35Z" fill="#f5f4ec"/></g><g transform="translate(201 0)"><path fill-rule="evenodd" d="M0 0H16L24 20L32 0H48V42H36V17L27 39H21L12 17V42H0Z" fill="#f5f4ec"/></g><g transform="translate(260 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#f5f4ec"/></g><g transform="translate(299 0)"><path fill-rule="evenodd" d="M7 0H28L35 7V35L28 42H0V32H23V27H6L0 21V7ZM12 10V18H23V10Z" fill="#f5f4ec"/></g></g></g></svg><label>反白单墨<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRmUiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzBiMGUxMyIgcng9IjE3Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOCAyMCkiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzIDApIHNrZXdYKC0xMikiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMEg3MUw1OSAxMkgwWiBNMCAxN0gyN0wyMiAyOEgxNFY0OEwwIDU5WiBNMzQgMTdINjJMNjkgMjRWMzlIMzlWNDRINjhMNTcgNTVIMzJMMjYgNDlWMjVaTTM5IDI3VjMxSDU2VjI3WiIgZmlsbD0iI2ZmYzEzYiIvPjwvZz48L2c+PC9zdmc+" download="F99-icon.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fe" viewBox="0 0 100 100"><rect width="100" height="100" fill="#0b0e13" rx="17"/><g transform="translate(8 20)"><g transform="translate(13 0) skewX(-12)"><path fill-rule="evenodd" d="M0 0H71L59 12H0Z M0 17H27L22 28H14V48L0 59Z M34 17H62L69 24V39H39V44H68L57 55H32L26 49V25ZM39 27V31H56V27Z" fill="#ffc13b"/></g></g></svg><label>应用图标<b>SVG ↓</b></label></a></section>
 <h2>俱乐部徽章 <small>CLUB MARKS　 /　 02</small></h2><section><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iRk9SR0UiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0zIDIxSDM0TDUwIDNMNjYgMjFIOTdMOTEgNDJMNzYgNTNWNzNMNTAgOTdMMjQgNzNWNTNMOSA0MloiIGZpbGw9IiNmZmY2ZGEiLz48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03IDI0SDM1TDUwIDdMNjUgMjRIOTNMODggNDBMNzMgNTJWNzJMNTAgOTNMMjcgNzJWNTJMMTIgNDBaIiBmaWxsPSIjMTQxNjFhIi8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNTAgMTNMNjAgMjRINDBaTTEyIDI4SDg4TDg0IDM4SDE2Wk0yMCA0Mkg4MUw2OSA1MEg2MUw1NyA1OUw2NyA2OEgzM0w0MyA1OUwzOSA1MEgzMlpNMzMgNzJINjdMNTAgODdaIiBmaWxsPSIjZmZiZjMyIi8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTMgMjhIODdMODQgMzJIMTVaTTQ0IDIxTDUwIDE0VjIxWiIgZmlsbD0iI2ZmZjZkYSIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQ4IDc1SDUyTDUwIDgyWiIgZmlsbD0iIzE0MTYxYSIvPjwvc3ZnPg==" download="FORGE.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FORGE" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M3 21H34L50 3L66 21H97L91 42L76 53V73L50 97L24 73V53L9 42Z" fill="#fff6da"/><path fill-rule="evenodd" d="M7 24H35L50 7L65 24H93L88 40L73 52V72L50 93L27 72V52L12 40Z" fill="#14161a"/><path fill-rule="evenodd" d="M50 13L60 24H40ZM12 28H88L84 38H16ZM20 42H81L69 50H61L57 59L67 68H33L43 59L39 50H32ZM33 72H67L50 87Z" fill="#ffbf32"/><path fill-rule="evenodd" d="M13 28H87L84 32H15ZM44 21L50 14V21Z" fill="#fff6da"/><path fill-rule="evenodd" d="M48 75H52L50 82Z" fill="#14161a"/></svg><label>匹兹堡熔炉<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iR0FMRSIgdmlld0JveD0iMCAwIDEwMCAxMDAiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEgMTRMNjkgMjBMODkgMzhMODMgNDFMOTkgNTBMOTAgNjdMNzYgNjFMNjEgNzBMNDUgOTFMMzIgNzJMNDAgNjNMMjIgNThMMzMgNTFMMTUgNDNMMzIgNDFMOCAzMUwzMSAzMloiIGZpbGw9IiNmNGY5ZmYiLz48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMCAxOEw2OCAyM0w4NCAzN0w3NiA0MEw5NSA1MUw4OSA2Mkw3NiA1N0w1OSA2N0w0NSA4NUwzNiA3Mkw0OSA2MEwyOSA1Nkw0MiA1MEwyNiA0NUw0NiA0MkwyMSAzNEw0MyAzNVoiIGZpbGw9IiMwOTI3NTQiLz48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMSAyMkw2NiAyN0w3NiAzNkw2NSAzNEw1OSAzOFpNMzMgMzlMNTYgNDFMNjQgNDdMNzcgNDVMOTEgNTJMODcgNTdMNzUgNTNMNTQgNjRMNjEgNTNMNDAgNTRMNTMgNDlaIiBmaWxsPSIjNjZjZGZkIi8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNDYgMzFMNjYgMzBMNzEgMzRMNjMgMzNMNTkgMzZaTTY3IDQxTDc0IDM5TDcwIDQ0Wk00MCA3M0w1NCA2M0w0NSA3OVoiIGZpbGw9IiNmNGY5ZmYiLz48L3N2Zz4=" download="GALE.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GALE" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M1 14L69 20L89 38L83 41L99 50L90 67L76 61L61 70L45 91L32 72L40 63L22 58L33 51L15 43L32 41L8 31L31 32Z" fill="#f4f9ff"/><path fill-rule="evenodd" d="M10 18L68 23L84 37L76 40L95 51L89 62L76 57L59 67L45 85L36 72L49 60L29 56L42 50L26 45L46 42L21 34L43 35Z" fill="#092754"/><path fill-rule="evenodd" d="M21 22L66 27L76 36L65 34L59 38ZM33 39L56 41L64 47L77 45L91 52L87 57L75 53L54 64L61 53L40 54L53 49Z" fill="#66cdfd"/><path fill-rule="evenodd" d="M46 31L66 30L71 34L63 33L59 36ZM67 41L74 39L70 44ZM40 73L54 63L45 79Z" fill="#f4f9ff"/></svg><label>波士顿风暴<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iVE9ST1MiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xIDEyTDIwIDMxTDM0IDI2TDUwIDMwTDY2IDI2TDgwIDMxTDk5IDEyTDk1IDQyTDc4IDUzTDY4IDUyTDY0IDgwTDUwIDkzTDM2IDgwTDMyIDUyTDIyIDUzTDUgNDJaIiBmaWxsPSIjZmZmMGNjIi8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNSAyMEwxOSAzNUwzNSAzMEw1MCAzNEw2NSAzMEw4MSAzNUw5NSAyMEw5MiA0MEw3OCA0OUw2NSA0N0w2MSA3OUw1MCA4OUwzOSA3OUwzNSA0N0wyMiA0OUw4IDQwWiIgZmlsbD0iIzU4MTkyYSIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE0IDM1TDIzIDQxTDMyIDM4TDI0IDQ2Wk04NiAzNUw3NyA0MUw2OCAzOEw3NiA0NlpNMzMgMzRMNTAgMzlMNjcgMzRMNjAgNDRMNTYgNjNMNTAgNjlMNDQgNjNMNDAgNDRaTTQyIDY5SDU4Vjc4TDUwIDg0TDQyIDc4WiIgZmlsbD0iI2ZmNjk0NiIvPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTI3IDQ5TDQzIDUzTDQyIDU4Wk03MyA0OUw1NyA1M0w1OCA1OFoiIGZpbGw9IiNmZmYwY2MiLz48L3N2Zz4=" download="TOROS.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TOROS" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M1 12L20 31L34 26L50 30L66 26L80 31L99 12L95 42L78 53L68 52L64 80L50 93L36 80L32 52L22 53L5 42Z" fill="#fff0cc"/><path fill-rule="evenodd" d="M5 20L19 35L35 30L50 34L65 30L81 35L95 20L92 40L78 49L65 47L61 79L50 89L39 79L35 47L22 49L8 40Z" fill="#58192a"/><path fill-rule="evenodd" d="M14 35L23 41L32 38L24 46ZM86 35L77 41L68 38L76 46ZM33 34L50 39L67 34L60 44L56 63L50 69L44 63L40 44ZM42 69H58V78L50 84L42 78Z" fill="#ff6946"/><path fill-rule="evenodd" d="M27 49L43 53L42 58ZM73 49L57 53L58 58Z" fill="#fff0cc"/></svg><label>奥斯汀公牛<b>SVG ↓</b></label></a><a href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iT1JDQVMiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0zIDc0TDIxIDUxTDIwIDMzTDMzIDM4UTM1IDE3IDY0IDdMNTggMzBRODQgMzEgOTggNTJMOTMgNjZMNjMgNzZMNTUgOTFMMjYgODFMOSA4NEwyMyA3MloiIGZpbGw9IiNlMGZmZjgiLz48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMCA2OUwyNSA1MkwyNCAzOEwzNiA0M1EzNyAyMiA1OSAxM0w1NCAzNFE4MiAzNCA5NCA1M0w5MCA2M0w2MCA3M0w1MyA4N0wyNSA3N0wxOSA3OUwzMyA2N1oiIGZpbGw9IiMwOTJiMzkiLz48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOCA2NVE0OCAyOCA3OCA0NVE2MiAyNyAzOSA0Nkw1MCAyN0w0MiA0N1pNMzUgNzNMNTEgODFMNTkgNjlMODMgNjRMNTAgNjVaIiBmaWxsPSIjMzllNGJjIi8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNTcgNTZRNjMgNDEgNzggNTFRNzAgNjAgNTcgNTZNMzcgNjRMODkgNTdMNjkgNjNaIiBmaWxsPSIjZTBmZmY4Ii8+PC9zdmc+" download="ORCAS.svg"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ORCAS" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M3 74L21 51L20 33L33 38Q35 17 64 7L58 30Q84 31 98 52L93 66L63 76L55 91L26 81L9 84L23 72Z" fill="#e0fff8"/><path fill-rule="evenodd" d="M10 69L25 52L24 38L36 43Q37 22 59 13L54 34Q82 34 94 53L90 63L60 73L53 87L25 77L19 79L33 67Z" fill="#092b39"/><path fill-rule="evenodd" d="M18 65Q48 28 78 45Q62 27 39 46L50 27L42 47ZM35 73L51 81L59 69L83 64L50 65Z" fill="#39e4bc"/><path fill-rule="evenodd" d="M57 56Q63 41 78 51Q70 60 57 56M37 64L89 57L69 63Z" fill="#e0fff8"/></svg><label>西雅图虎鲸<b>SVG ↓</b></label></a></section>
